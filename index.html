@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Teranga Restaurant - Dakar</title>
+</head>
+<body>
+ 
+  <!-- ========== EN-TETE ========== -->
+  <header>
+    <h1>TERANGA RESTAURANT</h1>
+    <p>La cuisine sénégalaise authentique - Dakar</p>    b
+  </header>
+ 
+  <!-- ========== NAVIGATION ========== -->
+  <!-- href="#id" = aller directement à la section -->
+  <nav>
+    <a href="#galerie">Notre Cuisine</a> |
+    <a href="#menu">Menu</a> |
+    <a href="#video">Vidéo</a> |
+    <a href="#reservation">Réserver</a>
+  </nav>
+ 
+  <hr>
+ 
+  <!-- ========== SECTION IMAGES ========== -->
+  <!-- img : src = adresse de l'image, alt = texte si l'image ne charge pas -->
+  <section id="galerie">
+    <h2>Nos Plats</h2>
+ 
+    <img
+      src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Thiéboudiène.jpg/640px-Thiéboudiène.jpg"
+      alt="Thiéboudienne"
+      width="300"
+    >
+ 
+    <img
+      src="https://images.unsplash.com/photo-1565299624 946-b28f40a0ae38?w=400"
+      alt="Grillades au feu de bois"
+      width="300"
+    >
+ 
+    <img
+      src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=400"
+      alt="Plat africain"
+      width="300"
+    >
+  </section>
+ 
+  <hr>
+ 
+  <!-- ========== TABLEAU MENU ========== -->
+  <!-- table > thead > tr > th  (titres)  -->
+  <!-- table > tbody > tr > td  (données) -->
+  <section id="menu">
+    <h2>Notre Menu</h2>
+ 
+    <table border="1">
+ 
+      <thead>
+        <tr>
+          <th>Plat</th>
+          <th>Description</th>
+          <th>Prix</th>
+        </tr>
+      </thead>
+ 
+      <tbody>
+        <tr>
+          <td>Thiéboudienne</td>
+          <td>Riz au poisson avec légumes</td>
+          <td>3 500 FCFA</td>
+        </tr>
+        <tr>
+          <td>Yassa Poulet</td>
+          <td>Poulet mariné à l'oignon et au citron</td>
+          <td>4 000 FCFA</td>
+        </tr>
+        <tr>
+          <td>Mafé</td>
+          <td>Viande en sauce d'arachide</td>
+          <td>3 800 FCFA</td>
+        </tr>
+        <tr>
+          <td>Pastels</td>
+          <td>Beignets farcis au poisson</td>
+          <td>1 500 FCFA</td>
+        </tr>
+        <tr>
+          <td>Bissap</td>
+          <td>Jus d'hibiscus naturel</td>
+          <td>500 FCFA</td>
+        </tr> b
+      </tbody>
+ 
+    </table>
+  </section>
+ 
+  <hr>
+ 
+  <!-- ========== VIDEO YOUTUBE ========== -->
+  <!-- iframe = une fenêtre qui affiche une autre page (YouTube) -->
+  <!-- src : remplacer par votre lien youtube.com/embed/IDENTIFIANT -->
+  <section id="video">
+    <h2>Notre Ambiance en Vidéo</h2>
+ 
+    <iframe
+      src="https://www.youtube.com/embed/dQw4w9WgXcQ"
+      width="600"
+      height="350"
+      allowfullscreen
+    ></iframe>
+  </section>
+ 
+  <hr>
+ 
+  <!-- ========== FORMULAIRE ========== -->
+  <!-- form : action = où envoyer, method = comment envoyer -->
+  <!-- label + input : toujours associés avec for= et id= -->
+  <section id="reservation">
+    <h2>Réserver une Table</h2>
+ 
+    <form action="#" method="POST">
+ 
+      <label for="nom">Votre Nom :</label><br>
+      <input type="text" id="nom" name="nom" placeholder="Amadou Diallo"><br><br>
+ 
+      <label for="email">Votre Email :</label><br>
+      <input type="email" id="email" name="email" placeholder="exemple@gmail.com"><br><br>
+ 
+      <label for="telephone">Votre Téléphone :</label><br>
+      <input type="tel" id="telephone" name="telephone" placeholder="+221 77 000 00 00"><br><br>
+ 
+      <label for="date">Date souhaitée :</label><br>
+      <input type="date" id="date" name="date"><br><br>
+ 
+      <label for="personnes">Nombre de personnes :</label><br>
+      <select id="personnes" name="personnes">
+        <option value="">-- Choisir --</option>
+        <option value="1">1 personne</option>
+        <option value="2">2 personnes</option>
+        <option value="3-4">3 à 4 personnes</option>
+        <option value="5-10">5 à 10 personnes</option>
+        <option value="10+">Plus de 10 personnes</option>
+      </select><br><br>
+ 
+      <label for="message">Message ou demande spéciale :</label><br>
+      <textarea id="message" name="message" rows="4" cols="50"
+        placeholder="Ex: allergie, anniversaire..."></textarea><br><br>
+ 
+      <input type="submit" value="Confirmer la Réservation">
+ 
+    </form>
+  </section>
+ 
+  <hr>
+ 
+  <!-- ========== PIED DE PAGE ========== -->
+  <footer>
+    <p>15, Avenue Cheikh Anta Diop - Plateau, Dakar</p>
+    <p>Tel : +221 33 820 00 00 | Email : contact@teranga-resto.sn</p>
+    <p>© 2025 Teranga Restaurant</p>
+  </footer>
+ 
+</body>
+</html>
